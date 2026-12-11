@@ -56,24 +56,7 @@ Database: MongoDB
 Authentication: Firebase/Auth0
 Deployment: Vercel (Frontend) & Render (Backend)
 
-**Daily Plan & Timeline**
-Day 1: Research & Planning (6-8 hours)
-Define core user flows (Issue submission, tracking, admin updates)
- Sketch low-fidelity wireframes for user and admin interfaces
- Tech stack finalization & project setup in GitHub
- Seek feedback from Tech Mentor on feasibility and improvements
 
---
-
- Day 2: UI Development & Backend Setup (6-8 hours)
- Convert wireframes into a React UI (Landing page, Issue Submission Form, Dashboard)
- Set up the backend (Express + MongoDB)
- Design API endpoints:
-POST /issues (Create issue)
-GET /issues (Fetch all issues)
-PATCH /issues/:id (Update issue status)
-Test API with Postman
- Frontend-backend integration begins
 
 --
 Day 3: Features Implementation & Testing (6-8 hours)
